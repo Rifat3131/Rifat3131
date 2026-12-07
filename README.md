@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Rifat
 
-<!--
-**Rifat3131/Rifat3131** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a third-year **BSc Applied Artificial Intelligence** student at the **University of Bradford**, working towards a career in AI engineering.
 
-Here are some ideas to get you started:
+I'm learning Python, machine learning and data analysis through coursework, group projects and regular practice. This profile is a place to share my progress and the things I build along the way.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently learning
+
+- Python and SQL
+- Machine learning and data analysis
+- Git, GitHub and collaborative development
+
+### University project
+
+[Wildfire Detection and Monitoring](https://github.com/Rifat3131/Group-K25) is a second-year group project exploring AI for wildfire detection.
+
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/md-rifatul-islam-64515a339/)
